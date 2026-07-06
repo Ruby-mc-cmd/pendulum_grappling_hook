@@ -1,0 +1,4 @@
+summon text_display ~ ~ ~ {Tags:["yrh.313.Chain"],billboard:"center",transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[2f,2f,2f]},text:{"color":"gray","italic":false,"text":"●"},background:16711680,teleport_duration:0}
+summon text_display ^ ^ ^0.3 {Tags:["yrh.313.Chain"],billboard:"center",transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[2f,2f,2f]},text:{"color":"dark_gray","italic":false,"text":"●"},background:16711680,teleport_duration:0}
+$execute facing entity @n[tag=pendulum_marker,nbt={data:{yrh:{313:{id:$(UUID)}}}}] feet positioned ^ ^ ^0.6 unless entity @n[tag=pendulum_marker,nbt={data:{yrh:{313:{id:$(UUID)}}}},distance=..0.7] run \
+    function yrh.313:sys/player/item/chain with entity @s

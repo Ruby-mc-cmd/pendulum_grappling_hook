@@ -1,0 +1,16 @@
+{
+    "criteria": {
+        " ": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "components": {
+                        "custom_data": {
+                            "yrh":{"313":"Hookshot"}
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

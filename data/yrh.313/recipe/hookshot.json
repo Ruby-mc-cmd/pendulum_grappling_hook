@@ -1,0 +1,27 @@
+{
+    "type": "crafting_shaped",
+    "category": "equipment",
+    "pattern": [
+        " B ",
+        "ABC",
+        " B "
+    ],
+    "key": {
+        "A": "crossbow",
+        "B": "iron_chain",
+        "C": "lever"
+    },
+    "result": {
+        "id": "clock",
+         "components": {
+            "item_name": {"text": "PendulumHookshot", "color": "gold", "bold": true},
+            "lore": [{"text": "Use the principle of the pendulum to fly!","color":"white","italic":false}],
+            "item_model": "yrh.313:hookshot",
+            "custom_data": {"yrh":{"313":"Hookshot"}},
+            "consumable": {"consume_seconds": 100000000000000, "animation": "none"},
+            "attribute_modifiers": [{"amount": 1024,"slot": "hand","operation": "add_value", "id": "yrh.313:pendulum","type": "safe_fall_distance","display": {"type": "hidden"}}],
+            "max_stack_size": 1
+        },
+        "count":1
+    }
+}
